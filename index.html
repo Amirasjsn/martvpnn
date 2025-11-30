@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فروش اکانت فیلترشکن</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "IRANSans", sans-serif;
+      background: #0a0f15;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* نئون سایبرپانک */
+    .neon {
+      color: #55fffc;
+      text-shadow: 0 0 10px #55fffc, 0 0 20px #55fffc, 0 0 40px #00eaff;
+    }
+
+    /* اسلایدر */
+    .slider {
+      width: 100%;
+      height: 300px;
+      overflow: hidden;
+      position: relative;
+      margin-bottom: 40px;
+    }
+
+    .slides {
+      width: 300%;
+      height: 100%;
+      display: flex;
+      animation: slide 12s infinite;
+    }
+
+    .slides img {
+      width: 100%;
+      object-fit: cover;
+    }
+
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      33% { transform: translateX(-100%); }
+      66% { transform: translateX(-200%); }
+      100% { transform: translateX(0); }
+    }
+
+    header {
+      padding: 50px;
+      text-align: center;
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      border-bottom: 3px solid #00eaff;
+    }
+
+    h1 {
+      font-size: 40px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 40px auto;
+    }
+
+    /* کارت‌ها */
+    .plans {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      width: 300px;
+      background: #111822;
+      padding: 25px;
+      border-radius: 15px;
+      border: 1px solid #0ff;
+      box-shadow: 0 0 15px rgba(0,255,255,0.3);
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 35px #00eaff;
+    }
+
+    .btn {
+      display: block;
+      background: #00eaff;
+      color: #000;
+      padding: 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      margin-top: 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #55fffc;
+    }
+
+    /* ویژگی‌ها */
+    .features {
+      background: #111822;
+      padding: 25px;
+      border-radius: 15px;
+      border: 1px solid #00eaff;
+      margin-top: 40px;
+    }
+
+    /* حالت لایت */
+    body.light {
+      background: #f5f5f5;
+      color: #000;
+    }
+
+    .toggle-btn {
+      position: fixed;
+      left: 20px;
+      bottom: 20px;
+      background: #00eaff;
+      color: #000;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 class="neon">فروش اکانت فیلترشکن پریمیوم</h1>
+    <p>سرورهای اختصاصی آلمان 🇩🇪 • سرعت فوق‌العاده • بدون محدودیت حجم</p>
+  </header>
+
+
+  <div class="container">
+    <h2 style="text-align:center;" class="neon">پلن‌های ویژه</h2>
+
+    <div class="plans">
+
+      <div class="card">
+        <h3>اکانت یک‌ماهه</h3>
+        <p>بدون محدودیت حجم</p>
+        <p>ویندوز • آیفون • سامسونگ</p>
+        <p>سرورها: آلمان 🇩🇪</p>
+        <h2>150,000 تومان</h2>
+        <a class="btn" href="https://t.me/AMIR12vpnNFC">خرید</a>
+      </div>
+
+      <div class="card">
+        <h3>اکانت سه‌ماهه</h3>
+        <p>پایداری بالا + سرعت عالی</p>
+        <p>سرورها: آلمان 🇩🇪</p>
+        <h2>390,000 تومان</h2>
+        <a class="btn" href="https://t.me/AMIR12vpnNFC">خرید</a>
+      </div>
+
+      <div class="card">
+        <h3>اکانت شش‌ماهه</h3>
+        <p>بدون محدودیت حجم</p>
+        <p>سرورها: آلمان 🇩🇪</p>
+        <h2>750,000 تومان</h2>
+        <a class="btn" href="https://t.me/AMIR12vpnNFC">خرید</a>
+      </div>
+
+    </div>
+
+    <div class="features">
+      <h2 class="neon">ویژگی‌ها</h2>
+      <ul>
+        <li>🛡 امنیت بالا با رمزگذاری قوی</li>
+        <li>🚀 سرعت بسیار بالا</li>
+        <li>♾ حجم نامحدود واقعی</li>
+        <li>📱 پشتیبانی از همه دستگاه‌ها</li>
+        <li>🇩🇪 سرورهای اختصاصی کشور آلمان</li>
+        <li>🎧 پشتیبانی سریع در تلگرام</li>
+      </ul>
+    </div>
+
+    <h2 class="neon" style="margin-top:40px;">ارتباط با پشتیبانی</h2>
+    <p>برای خرید، تمدید یا دریافت کانفیگ:</p>
+    <a href="https://t.me/AMIR12vpnNFC" class="btn">تلگرام: AMIR Linux@</a>
+
+  </div>
+
+  <div class="toggle-btn" onclick="toggleMode()">حالت لایت / دارک</div>
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle("light");
+    }
+  </script>
+
+</body>
+</html>
